@@ -91,25 +91,25 @@ public class Main
 		//System.out.println("║" + ASCII_ART_3 + uscisNum + category + cardNum + "║");
 		System.out.printf("║%s%s%7s%25s%2s║%n", ASCII_ART_3, uscisNum, category, cardNum, "");
 		//System.out.println("║" + ASCII_ART_4 + LABEL_BIRTH_COUNTRY + "║");
-		System.out.printf("║%s%s%30s║%n", ASCII_ART_4, LABEL_BIRTH_COUNTRY, "");
+		System.out.printf("║%s%s%29s║%n", ASCII_ART_4, LABEL_BIRTH_COUNTRY, "");
 		//System.out.println("║" + ASCII_ART_5 + birthCountry + "║");
 		System.out.printf("║%s%s%36s║%n", ASCII_ART_5, birthCountry, "");
+		//System.out.println("║" + ASCII_ART_6 + LABEL_TERMS_CONDITIONS + "║");
+		System.out.printf("║%s%s%25s║%n", ASCII_ART_6, LABEL_TERMS_CONDITIONS, "");
+		//System.out.println("║" + ASCII_ART_7 + termsAndConditions + "║");
+		System.out.printf("║%s%s%41s║%n", ASCII_ART_7, termsAndConditions, "");
+		//System.out.println("║" + ASCII_ART_8 + LABEL_BIRTH_DATE + LABEL_SEX + "║");
+		System.out.printf("║%s%s%5s%27s║%n", ASCII_ART_8, LABEL_BIRTH_DATE, LABEL_SEX, "");
+		//System.out.println("║" + ASCII_ART_9 + dateOfBirth + sex + "║");
+		System.out.printf("║%s%s%5s%29s║%n", ASCII_ART_9, dateOfBirth, sex, "");
+		//System.out.println("║                         " + LABEL_VALID_DATE + validDate + "║")
+		System.out.printf("║%36s%14s%20s║%n", LABEL_VALID_DATE, validDate, "");
+		//System.out.println("║                         " + LABEL_EXPIRE_DATE + expireDate + "║");
+		System.out.printf("║%38s%12s%20s║%n", LABEL_EXPIRE_DATE, expireDate, "");
+		//System.out.println("║" + ASCII_CREDIT + LABEL_REENTRY_DISCLAIMER + "║");
+		System.out.printf("║%18s%32s%16s║%n", ASCII_CREDIT, LABEL_REENTRY_DISCLAIMER, "");
 		//
-		System.out.println("║" + ASCII_ART_6 + LABEL_TERMS_CONDITIONS + "║");
-		//
-		System.out.println("║" + ASCII_ART_7 + termsAndConditions + "║");
-		//
-		System.out.println("║" + ASCII_ART_8 + LABEL_BIRTH_DATE + LABEL_SEX + "║");
-		//
-		System.out.println("║" + ASCII_ART_9 + dateOfBirth + sex + "║");
-		//
-		System.out.println("║                         " + LABEL_VALID_DATE + validDate + "║");
-		//
-		System.out.println("║                         " + LABEL_EXPIRE_DATE + expireDate + "║");
-		//
-		System.out.println("║" + ASCII_CREDIT + LABEL_REENTRY_DISCLAIMER + "║");
-		//
-		System.out.println("╚══════════════════════════════════════════════════════════════════════╝");
+		System.out.printf("╚══════════════════════════════════════════════════════════════════════╝");
 		
 	}
 }
